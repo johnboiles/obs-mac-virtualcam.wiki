@@ -1,5 +1,3 @@
-# Compatibility
-
 A list of programs this is currently compatible with. Please note that this list is not complete.
 
 If you find inaccuracies in this list or want to provide more detail, please edit this Wiki.
