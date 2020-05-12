@@ -7,7 +7,7 @@ If you find inaccuracies in this list or want to provide more detail, please edi
 |Program|Compatiblity|Notes|
 |---|---|---|
 |Google Chrome|Yes||
-|Zoom|No*|Possible to run by changing entitlements. See note on apps that don't allow DAL plugins.|
+|Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Skype|Yes||
 |Discord|Yes||
 |QuickTime Player|Maybe|May stop recording instantly|
