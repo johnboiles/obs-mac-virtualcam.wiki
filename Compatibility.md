@@ -14,8 +14,8 @@ If you find inaccuracies in this list or want to provide more detail, please edi
 |Photo Booth|Maybe|Seems to work for 4:3 resolutions for some people 🤷‍♂️|
 |FaceTime|No*|May work in older versions of macOS 🤷‍♂️|
 |Safari|No|
-|Slack|No*|Possible to run by changing entitlements. See note on apps that don't allow DAL plugins.||
-|Amazon Chime|No*|Possible to run by changing entitlements. See note on apps that don't allow DAL plugins.|
+|Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
+|Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Microsoft Teams|Yes||
 |RingCentral|Yes||
 |Brave|Yes||
