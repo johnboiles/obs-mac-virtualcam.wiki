@@ -16,6 +16,7 @@ If you find inaccuracies in this list or want to provide more detail, please edi
 |Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
 |Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Microsoft Teams|Yes||
+|Messenger Rooms|Yes|But start Messenger Rooms first, then launch OBS and start Virtual Camera.
 |RingCentral|Yes||
 |Brave|Yes||
 |Edge|Yes||
