@@ -23,6 +23,7 @@ If you find inaccuracies in this list or want to provide more detail, please edi
 |Firefox|No|
 |Webex Meetings|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |Webex Teams|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
+|Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 
 ## Why doesn't my app work
 
