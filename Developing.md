@@ -30,7 +30,7 @@ brew install FFmpeg x264 Qt5 cmake mbedtls swig
 mkdir build
 cd build
 # Note: if you installed homebrew to a custom location, this will be $BREW_INSTALL_PATH/opt/qt
-export QTDIR=/usr/local/opt/qt
+export QTDIR=$(brew --prefix)/opt/qt
 cmake .. && make -j
 
 # Clone this repo
@@ -68,7 +68,7 @@ You can use cmake to generate an `xcodeproj` file to open all the files in Xcode
 # Set an environment variable that points to the directory for your OBS clone
 export OBS_DIR=$PWD/../obs-studio
 # Set an environment variable pointing to QT
-export QTDIR=/usr/local/opt/qt
+export QTDIR=$(brew --prefix)/opt/qt
 
 mkdir xcode
 cd xcode
