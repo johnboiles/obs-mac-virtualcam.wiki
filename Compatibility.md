@@ -5,7 +5,7 @@ If you find inaccuracies in this list or want to provide more detail, please edi
 |Program|Compatiblity|Notes|
 |---|---|---|
 |Google Chrome|Yes||
-|BigBlueButton | Works with [BigBlueButton](https://bigbluebutton.org) tested within LMS [ILIAS](https://www.ilias.de) using Google Chrome ||
+|BigBlueButton | YES | Works with [BigBlueButton](https://bigbluebutton.org) tested within LMS [ILIAS](https://www.ilias.de) using Google Chrome |
 |Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Skype|Yes||
 |BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
