@@ -1,30 +1,30 @@
 A list of programs this is currently compatible with. Please note that this list is not complete.
 
-If you find inaccuracies in this list or want to provide more detail, please edit this Wiki.
+If you find inaccuracies in this list or want to provide more detail, you can edit this Wiki. Please sort the apps by importance and logical connections (e.g. all browsers together).
 
 |Program|Compatiblity|Notes|
 |---|---|---|
 |Google Chrome|Yes||
-|BigBlueButton | YES | Works with [BigBlueButton](https://bigbluebutton.org) tested within LMS [ILIAS](https://www.ilias.de) using Google Chrome |
+|Firefox|Maybe|Seems to work for some people 🤷‍♂️|
+|Safari|No|
+|Edge|Yes||
 |Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Skype|Yes||
-|BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
 |Discord|Yes||
+|Microsoft Teams|Yes||
 |QuickTime Player|Maybe|May stop recording instantly|
 |Photo Booth|Maybe|Seems to work for 4:3 resolutions for some people 🤷‍♂️|
 |FaceTime|No*|May work in older versions of macOS 🤷‍♂️|
-|Safari|No|
 |Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
 |Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Microsoft Teams|Yes||
-|Messenger Rooms|Yes|But start Messenger Rooms first, then launch OBS and start Virtual Camera.
-|RingCentral|Yes||
-|Brave|Yes||
-|Edge|Yes||
-|Firefox|Maybe|Seems to work for some people 🤷‍♂️|
-|Screen (screen.so) |No|
+|Messenger Rooms|Yes|But start Messenger Rooms first, then launch OBS and start Virtual Camera.|
 |Webex Meetings|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |Webex Teams|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
+|RingCentral|Yes||
+|Brave|Yes||
+|Screen (screen.so) |No|
+|BigBlueButton | YES | Works with [BigBlueButton](https://bigbluebutton.org) tested within LMS [ILIAS](https://www.ilias.de) using Google Chrome |
+|BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
 
