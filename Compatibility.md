@@ -8,8 +8,8 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Firefox|Maybe|Seems to work for some people 🤷‍♂️|
 |Safari|No|
 |Edge|Yes||
-|Zoom|Yes|Zoom fixed the bug.|
-|Skype|No*|See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins), but use `sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app` instead or download older version of Skype and don't drag the Skype app to your applications folder, instead drag the .dmg file to your Applications folder and open Skype from the dmg file.|
+|Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
+|Skype|No*|See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins), but use `sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app` instead.|
 |Discord|Yes||
 |Microsoft Teams|Yes||
 |QuickTime Player|Maybe|May stop recording instantly|
