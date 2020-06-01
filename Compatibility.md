@@ -2,6 +2,8 @@ A list of programs this is currently compatible with. Please note that this list
 
 If you find inaccuracies in this list or want to provide more detail, you can edit this Wiki. Please sort the apps by importance and logical connections (e.g. all browsers together).
 
+*Please do not remove significant information without further notice!*
+
 |Program|Compatiblity|Notes|
 |---|---|---|
 |Google Chrome|Yes||
