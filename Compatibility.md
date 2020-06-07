@@ -29,7 +29,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
-|OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires "sudo" when executing OpenCV-Python code. [(Python Binary Example)](#binary-executables-python-nodejs-etc) Normal OpenCV  hasn't been tested yet, but should work with "sudo" also.|
+|OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code. (Ex. `sudo python3 webcam.py`) Normal OpenCV hasn't been tested yet, but should work with `sudo` also.|
 
 ## Why doesn't my app work
 
@@ -51,8 +51,3 @@ Recent versions of macOS seem to disallow DAL plugins for system apps (e.g. Safa
 
 TODO: Which versions of macOS block DAL plugins in which apps?
 
-
-### Binary Executables (Python, Node.js, etc.)
-
-On macOS Catalina, "sudo" can been used when binaries request use of the Virtual Cam.
-Ex. "sudo python3 webcam.py"
