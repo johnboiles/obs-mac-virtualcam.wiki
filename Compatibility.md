@@ -10,7 +10,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Firefox|Maybe|Seems to work for some people 🤷‍♂️|
 |Safari|No|
 |Edge|Yes||
-|Zoom|Yes|Works with zoom 5.0.4. prior notes from when it didn't work: Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
+|Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Skype|No*|See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins), but use `sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app` instead.|
 |Discord|Yes||
 |Microsoft Teams|Yes||
