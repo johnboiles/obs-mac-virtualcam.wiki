@@ -25,7 +25,8 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |RingCentral|Yes||
 |Brave|Yes||
 |Screen (screen.so) |No|
-|BigBlueButton |Yes||
+|BigBlueButton |Yes|
+|Webinar Jam |Yes|MacOS Catalina — reboot once installed|
 |BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
