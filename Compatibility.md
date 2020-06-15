@@ -27,7 +27,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Screen (screen.so) |No|
 |BigBlueButton |Yes|
 |Webinar Jam |Yes|MacOS Catalina — reboot once installed|
-|BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.|
+|BlueJeans|Yes|*Doesn't appear to work in MacOS Catalina 10.15.4 (19E287). The plugin appears in OBS Studio. Camera doesn't appear in Bluejeans. Previously, I've been using the compiled version of OBS and this virtual-camera plugin sending to CamTwist, and using Camtwist in Bluejeans. Doesn't work that way either.  Worked for me on Catalina 10.15.4, pre-compiled OBS 25.0.8, and BlueJeans 2.21.0 - marclevoy@|
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code. (Ex. `sudo python3 webcam.py`) Normal OpenCV hasn't been tested yet, but should work with `sudo` also.|
