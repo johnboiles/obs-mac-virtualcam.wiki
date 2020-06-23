@@ -27,11 +27,11 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Brave|Yes||
 |Screen (screen.so) |No|
 |BigBlueButton |Yes|
-|Webinar Jam |Yes|MacOS Catalina — reboot once installed|
+|Webinar Jam |Yes||
 |BlueJeans|Yes||
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
-|OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code. (Ex. `sudo python3 webcam.py`) Normal OpenCV hasn't been tested yet, but should work with `sudo` also.|
+|OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
 
 ## Why doesn't my app work
 
