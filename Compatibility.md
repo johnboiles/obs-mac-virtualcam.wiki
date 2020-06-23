@@ -19,7 +19,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |FaceTime|No*|May work in older versions of macOS 🤷‍♂️|
 |Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
 |Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Messenger Rooms|Yes|But start Messenger Rooms first, then launch OBS and start Virtual Camera.|
+|Messenger Rooms|Yes||
 |Webex Meetings|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |Webex Teams|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |RingCentral|Yes||
