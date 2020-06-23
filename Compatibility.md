@@ -11,8 +11,8 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Safari|No|
 |Edge|Yes||
 |Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Skype|No*|See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins), but use `sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app` instead.|
-|Discord|Yes||
+|Skype|No*|Possible to run by removing the signature of the Renderer. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
+|Discord|Yes*|May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Microsoft Teams|Yes||
 |QuickTime Player|Yes||
 |Photo Booth|Maybe|Seems to work for 4:3 resolutions for some people 🤷‍♂️|
@@ -45,6 +45,12 @@ You can try to re-codesign the application to avoid this. Please be aware this c
 
 ```bash
 sudo codesign -f -s - /Applications/zoom.us.app
+```
+
+If that doesn't help, you can try to remove the signature of the Renderer. Please be aware this could also have security implications. For example Skype:
+
+```bash
+sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app
 ```
 
 ### macOS System Apps block DAL plugins
