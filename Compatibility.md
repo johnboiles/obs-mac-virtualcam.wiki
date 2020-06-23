@@ -23,6 +23,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Webex Meetings|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |Webex Teams|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |RingCentral|Yes||
+|AdobeConnect|Yes||
 |Brave|Yes||
 |Screen (screen.so) |No|
 |BigBlueButton |Yes|
