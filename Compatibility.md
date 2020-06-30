@@ -10,7 +10,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Firefox|Maybe|Seems to work for some people 🤷‍♂️|
 |Safari|No|
 |Edge|Yes||
-|Zoom|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
+|Zoom|Yes|Fixed in 5.1.1.|
 |Skype|No*|Possible to run by removing the signature of the Renderer. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Discord|Yes*|May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Microsoft Teams|Yes||
