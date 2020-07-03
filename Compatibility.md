@@ -33,6 +33,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Alibaba DingTalk|Yes||
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
 |GoTo Meeting|Yes|works with GoToMeeting10.10.1 build 17956|
+|TrueConf|Yes||
 
 ## Why doesn't my app work
 
