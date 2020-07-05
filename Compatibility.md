@@ -20,7 +20,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
 |Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Messenger Rooms|Yes||
-|Webex Meetings|Yes|Should be fixed in 40.6.4.13|
+|Webex Meetings|Yes|Should be fixed in 40.6.4.13 - [comment that 40.6.5.5 does not work](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653939154)|
 |Webex Teams|No|May be fixed June 2020 - See [comment](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-627443884)|
 |RingCentral|Yes||
 |AdobeConnect|Yes||
