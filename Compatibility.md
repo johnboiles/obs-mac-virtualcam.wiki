@@ -57,7 +57,18 @@ sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Sky
 
 ### macOS System Apps block DAL plugins
 
-Recent versions of macOS seem to disallow DAL plugins for system apps (e.g. Safari, Facetime, Photobooth). More investigation is needed to understand if this is the same issue as above, just for Apple provided apps, or if there's some other mechnaism that is blocking the DAL plugin from running.
+Recent versions of macOS seem to disallow DAL plugins for system apps (e.g. Safari, FaceTime, Photo Booth). More investigation is needed to understand if this is the same issue as above, just for Apple provided apps, or if there's some other mechanism that is blocking the DAL plugin from running.
 
 TODO: Which versions of macOS block DAL plugins in which apps?
 
+### Workarounds
+
+One option to allow macOS to allow DAL plugins in system apps/codesigned apps is to disable the system integrity protections (SIP) that cause these plugins to fail to load.
+
+This cannot be stressed enough, but _**DO THIS AT YOUR OWN RISK**_. You do not need to fully disable SIP to have DAL plugins start working which is good, but this can have MAJOR security implications.
+
+To disable the filesystem part of SIP (that blocks the DAL plugins from loading) run the following command in recovery mode (reboot holding Command + R):
+
+`csrutil enable --without fs`
+
+Once again, _**PLEASE**_ research the security implications for yourself. You can read more about the details of SIP [here](https://eclecticlight.co/2017/04/28/sierras-system-integrity-protection-sip-beyond-root/). If you are doing this on a company device make sure this is not going against work policy.
