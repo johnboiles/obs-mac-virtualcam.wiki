@@ -61,7 +61,7 @@ Recent versions of macOS seem to disallow DAL plugins for system apps (e.g. Safa
 
 TODO: Which versions of macOS block DAL plugins in which apps?
 
-### Workarounds
+## SIP Workaround
 
 One option to allow macOS to allow DAL plugins in system apps/codesigned apps is to disable the system integrity protections (SIP) that cause these plugins to fail to load.
 
