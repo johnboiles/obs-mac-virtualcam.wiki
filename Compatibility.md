@@ -29,6 +29,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |BigBlueButton |Yes|
 |Webinar Jam |Yes||
 |BlueJeans|Yes||
+|Bluejeans Events|No||
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
