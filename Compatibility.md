@@ -13,7 +13,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Zoom|Yes|Fixed in 5.1.1.|
 |Skype|No*|Possible to run by removing the signature of the Renderer. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Discord|Yes*|May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Microsoft Teams|No* | Possibly works on Windows.  Broke for MacOSX as of Teams 1.3.00.18164.  Workaround here:  https://github.com/johnboiles/obs-mac-virtualcam/issues/172|
+|Microsoft Teams|Yes||
 |QuickTime Player|Yes||
 |Photo Booth|Maybe|Seems to work for 4:3 resolutions for some people 🤷‍♂️|
 |FaceTime|No*|May work in older versions of macOS 🤷‍♂️|
