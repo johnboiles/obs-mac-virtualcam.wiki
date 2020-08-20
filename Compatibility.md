@@ -25,7 +25,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |RingCentral|Yes||
 |AdobeConnect|Yes||
 |Brave|Yes||
-|Screen (screen.so) |No|
+|Screen (screen.so) |No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins]
 |BigBlueButton |Yes|
 |Webinar Jam |Yes||
 |BlueJeans|Yes||
