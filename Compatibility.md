@@ -20,7 +20,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Slack|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).||
 |Amazon Chime|No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |Messenger Rooms|Yes||
-|Webex Meetings|No| Not working on current desktop versions. [Not supported by Cisco.](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)  Works for Webex if meeting is started with web app in google chrome.  Need to set camera in google chrome to OBS Virtual Camera and select OBS Virtual Camera in webex web app.  Runs slower in web app thus recommend closing unnecessary programs while using.|
+|Webex Meetings|No| Not working on current desktop versions. [Not supported by Cisco](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)|
 |Webex Teams|No| Not working on current desktop versions. [Not supported by Cisco](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)|
 |RingCentral|Yes||
 |AdobeConnect|Yes||
