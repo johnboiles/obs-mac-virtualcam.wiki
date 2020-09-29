@@ -55,13 +55,15 @@ If that doesn't help, you can try to remove the signature of the Renderer. Pleas
 ```bash
 sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app
 ```
-Webex Meetings
-[Not supported by Cisco](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)
+#### Webex Meetings
+
+[Not supported by Cisco](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)  
 Can be fixed by removing the signature of the Meeting Centre.app (warning this needs to be done for every version that may be called). Then launch the meeting which will fail, then from a command line launch the app by hand.
-The apps are in the folder ~/Library/Application Support/WebEx Folder with versions being in the format T33_64UMC_40.9.6.11 and the manual launch command is Meeting\ Center.app/Contents/MacOS/Meeting\ Center. This will lose the menu at the top of the screen so is a partial workaround. Webex Teams is easier to get working
-Webex Teams
+The apps are in the folder _~/Library/Application Support/WebEx Folder_ with versions being in the format _T33_64UMC_40.9.6.11_ and the manual launch command is _Meeting\ Center.app/Contents/MacOS/Meeting\ Center_. This will lose the menu at the top of the screen so is a partial workaround. Webex Teams is easier to get working
+#### Webex Teams
 [Not supported by Cisco](https://github.com/johnboiles/obs-mac-virtualcam/issues/4#issuecomment-653959436)
-From memory I removed the signature of both /Applications/Webex Teams.app/ and /Applications/Webex Teams.app/Contents/MacOS/CiscoSparkHelper and this is the easiest method to join Webex Teams without the rigmarole required for the Meeting Centre app.
+
+From memory I removed the signature of both _/Applications/Webex Teams.app/_ and _/Applications/Webex Teams.app/Contents/MacOS/CiscoSparkHelper_ and this is the easiest method to join Webex Teams without the rigmarole required for the Meeting Centre app.
 
 
 ### macOS System Apps block DAL plugins
