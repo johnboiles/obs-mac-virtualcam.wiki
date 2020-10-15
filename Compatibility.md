@@ -28,14 +28,14 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Screen (screen.so) |No*|Possible to run by changing entitlements. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
 |BigBlueButton |Yes|with Firefox or Chrome|
 |Webinar Jam |Yes||
-|BlueJeans|Yes||
+|BlueJeans|Yes|Tested with Version 2.24.0 (2.24.0.184)|
 |Bluejeans Events|No||
 |Tencent Meeting|No|App crashes after changed entitlements. More test needed.|
 |Alibaba DingTalk|Yes||
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
 |GoTo Meeting|Yes|works with GoToMeeting10.10.1 build 17956|
 |TrueConf|Yes||
-|BlueJeans|Yes|Tested with Version 2.24.0 (2.24.0.184)|
+
 
 ## Why doesn't my app work
 
