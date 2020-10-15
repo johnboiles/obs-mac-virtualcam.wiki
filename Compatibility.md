@@ -35,6 +35,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
 |GoTo Meeting|Yes|works with GoToMeeting10.10.1 build 17956|
 |TrueConf|Yes||
+|iMovie|Yes|In the import media dialog, select OBS Virtual Camamera|
 
 
 ## Why doesn't my app work
