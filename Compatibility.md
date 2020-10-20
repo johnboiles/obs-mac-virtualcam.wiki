@@ -6,7 +6,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 
 |Program|Compatiblity|Notes|
 |---|---|---|
-|Google Chrome|Yes||
+|Google Chrome|Yes|Chrome needs to be restarted to pick up the camera|
 |Firefox|Maybe|Seems to work for some people 🤷‍♂️|
 |Safari|No|
 |Edge|Yes||
