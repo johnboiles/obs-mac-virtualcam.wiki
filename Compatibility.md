@@ -76,3 +76,12 @@ To disable the filesystem part of SIP (that blocks the DAL plugins from loading)
 csrutil enable --without fs
 ```
 
+### MS Teams code unsigning script
+```bash
+#/bin/bash
+sudo codesign --remove-signature "/Applications/Microsoft Teams.app"
+sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper.app"
+sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (Renderer).app"
+sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (GPU).app"
+sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (Plugin).app"
+```
