@@ -1,4 +1,5 @@
 A list of programs this is currently compatible with. Please note that this list is not complete.
+Also note you have to fully restart the program you are using to recognize the virtual camera.
 
 If you find inaccuracies in this list or want to provide more detail, you can edit this Wiki. Please sort the apps by importance and logical connections (e.g. all browsers together).
 
@@ -6,7 +7,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 
 |Program|Compatiblity|Notes|
 |---|---|---|
-|Google Chrome|Yes|Chrome needs to be restarted to pick up the camera|
+|Google Chrome|Yes||
 |Firefox|Maybe|Seems to work for some people 🤷‍♂️|
 |Safari|No|
 |Edge|Yes||
