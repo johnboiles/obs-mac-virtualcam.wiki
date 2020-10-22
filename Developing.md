@@ -31,7 +31,7 @@ mkdir build
 cd build
 # Note: if you installed homebrew to a custom location, this will be $BREW_INSTALL_PATH/opt/qt
 export QTDIR=$(brew --prefix)/opt/qt
-cmake .. && make -j
+cmake -DDISABLE_PYTHON=ON .. && make -j
 
 # Clone this repo
 cd ../..
