@@ -13,9 +13,9 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |Edge|Yes||
 |Brave|Yes||
 |Zoom|Yes|Fixed in 5.1.1.|
-|Skype|No*|Possible to run by removing the signature of the Renderer. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Discord|Yes*|May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins).|
-|Microsoft Teams|Maybe|Seems to for some people 🤷‍♂️. Some janky workarounds are available [here](https://github.com/johnboiles/obs-mac-virtualcam/issues/172). Try [this script](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#MS-Teams-code-unsigning-script).|
+|Skype|No*|Possible to run by removing the signature of the Renderer. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins) and unsign `Skype Helper (Renderer).app`.|
+|Discord|Yes*|May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins) and unsign the following helpers: `Discord Helper.app`, `Discord Helper (GPU).app`, `Discord Helper (Plugin).app` and `Discord Helper (Renderer).app`.|
+|Microsoft Teams|Maybe|Seems to for some people 🤷‍♂️. May need removal of the Renderer signature for some people. See note [on apps that don't allow DAL plugins](https://github.com/johnboiles/obs-mac-virtualcam/wiki/Compatibility#apps-dont-allow-dal-plugins) and try to unsign the following helpers: `Microsoft Teams Helper.app`, `Microsoft Teams Helper (GPU).app`, `Microsoft Teams Helper (Plugin).app` and `Microsoft Teams Helper (Renderer).app`. If that doesn't help, some janky workarounds are available [here](https://github.com/johnboiles/obs-mac-virtualcam/issues/172).|
 |QuickTime Player|Yes||
 |Photo Booth|Maybe|Seems to work for 4:3 resolutions for some people 🤷‍♂️|
 |FaceTime|No*|May work in older versions of macOS (not 10.14.6) 🤷‍♂️|
@@ -52,10 +52,10 @@ You can try to re-codesign the application to avoid this. Please be aware this c
 sudo codesign -f -s - /Applications/zoom.us.app
 ```
 
-If that doesn't help, you can try to remove the signature of the Renderer. Please be aware this could also have security implications. For example Skype:
+If that doesn't help, you can try to remove the signature of some helper programs. Please be aware this could also have security implications. (Make sure to replace HELPER_NAME with the name of the helper):
 
 ```bash
-sudo codesign --remove-signature /Applications/Skype.app/Contents/Frameworks/Skype\ Helper\ \\(Renderer\\).app
+sudo codesign --remove-signature /Applications/APP_NAME/Contents/Frameworks/HELPER_NAME
 ```
 
 ### macOS System Apps block DAL plugins
@@ -75,14 +75,4 @@ To disable the filesystem part of SIP (that blocks the DAL plugins from loading)
 
 ```bash
 csrutil enable --without fs
-```
-
-### MS Teams code unsigning script
-```bash
-#/bin/bash
-sudo codesign --remove-signature "/Applications/Microsoft Teams.app"
-sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper.app"
-sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (Renderer).app"
-sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (GPU).app"
-sudo codesign --remove-signature "/Applications/Microsoft Teams.app/Contents/Frameworks/Microsoft Teams Helper (Plugin).app"
 ```
