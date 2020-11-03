@@ -37,6 +37,7 @@ If you find inaccuracies in this list or want to provide more detail, you can ed
 |OpenCV & OpenCV-Python|Yes*|*macOS Catalina requires `sudo` when executing OpenCV-Python code.|
 |GoTo Meeting|Yes||
 |TrueConf|Yes||
+|D8E|Yes||
 
 ## Why doesn't my app work
 
